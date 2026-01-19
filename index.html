@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luna Piena | Gelateria Funzionale & Wellness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-warm: #fdf6f0;
+            --brand-accent: #d4a373;
+            --brand-dark: #4a3728;
+            --brand-soft: #e9edc9;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--brand-warm);
+            color: var(--brand-dark);
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .glass-nav {
+            background: rgba(253, 246, 240, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(74, 55, 40, 0.1);
+        }
+        .flavor-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(40px);
+            opacity: 0.4;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter text-amber-900">LUNA PIENA</div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-widest">
+                <a href="#concept" class="hover:text-amber-600 transition">Il Concept</a>
+                <a href="#menu" class="hover:text-amber-600 transition">I Gusti</a>
+                <a href="#kit" class="hover:text-amber-600 transition">Emergency Kit</a>
+                <a href="#contatti" class="hover:text-amber-600 transition">Trova il Rifugio</a>
+            </div>
+            <button class="bg-amber-800 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-amber-900 transition shadow-lg">
+                Ordina Ora
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 px-6 overflow-hidden">
+        <div class="blob bg-amber-400 w-64 h-64 top-20 -left-20 rounded-full"></div>
+        <div class="blob bg-rose-300 w-80 h-80 bottom-10 -right-20 rounded-full"></div>
+        
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block px-4 py-1 border border-amber-800 rounded-full text-xs font-bold mb-6 tracking-widest uppercase text-amber-800">Per quei giorni lì</span>
+            <h1 class="text-5xl md:text-7xl mb-6 leading-tight text-amber-950">Non è solo gelato, è un abbraccio ghiacciato.</h1>
+            <p class="text-lg md:text-xl text-gray-700 mb-10 leading-relaxed font-light">
+                Abbiamo creato la prima gelateria funzionale dedicata alle donne in fase pre-mestruale. Ingredienti naturali per coccolare l'umore e placare i crampi.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#menu" class="bg-amber-800 text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:scale-105 transition">Esplora i Gusti</a>
+                <a href="#concept" class="bg-white border border-amber-800 text-amber-800 px-8 py-4 rounded-full text-lg font-bold hover:bg-amber-50 transition">Perché Luna Piena?</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="concept" class="py-20 bg-white px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 text-center">
+            <div class="p-6">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-amber-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Zero Sensi di Colpa</h3>
+                <p class="text-gray-600">Zuccheri a basso indice glicemico per evitare i crolli di energia e l'irritabilità.</p>
+            </div>
+            <div class="p-6">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-amber-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Potenziato dal Magnesio</h3>
+                <p class="text-gray-600">I nostri ingredienti sono selezionati per combattere naturalmente i crampi addominali.</p>
+            </div>
+            <div class="p-6">
+                <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-amber-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold mb-4">Zona Comfort</h3>
+                <p class="text-gray-600">Un locale pensato per accoglierti con coperte, tisane e poltrone massaggianti.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl mb-4">La Scienza del Craving</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Ogni gusto è formulato con nutrizionisti per rispondere a una necessità biochimica specifica della fase luteale.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Flavor 1 -->
+                <div class="flavor-card bg-white p-2 rounded-3xl shadow-lg border border-gray-100">
+                    <div class="h-48 rounded-2xl bg-amber-200 mb-6 flex items-center justify-center">
+                        <span class="text-6xl">🍫</span>
+                    </div>
+                    <div class="px-4 pb-6">
+                        <h4 class="text-xl font-bold mb-1">Fondente 80% e Sale</h4>
+                        <span class="text-xs font-semibold text-rose-500 bg-rose-50 px-2 py-1 rounded mb-4 inline-block tracking-tighter">MAGNESIO + SEROTONINA</span>
+                        <p class="text-gray-600 text-sm">Contrasta i crampi e regala un picco immediato di buonumore.</p>
+                    </div>
+                </div>
+                <!-- Flavor 2 -->
+                <div class="flavor-card bg-white p-2 rounded-3xl shadow-lg border border-gray-100">
+                    <div class="h-48 rounded-2xl bg-blue-100 mb-6 flex items-center justify-center">
+                        <span class="text-6xl">🍌</span>
+                    </div>
+                    <div class="px-4 pb-6">
+                        <h4 class="text-xl font-bold mb-1">Banana e Noci</h4>
+                        <span class="text-xs font-semibold text-blue-500 bg-blue-50 px-2 py-1 rounded mb-4 inline-block tracking-tighter">POTASSIO + B6</span>
+                        <p class="text-gray-600 text-sm">Addio ritenzione idrica. Un alleato contro il gonfiore alle gambe.</p>
+                    </div>
+                </div>
+                <!-- Flavor 3 -->
+                <div class="flavor-card bg-white p-2 rounded-3xl shadow-lg border border-gray-100">
+                    <div class="h-48 rounded-2xl bg-pink-100 mb-6 flex items-center justify-center">
+                        <span class="text-6xl">🍓</span>
+                    </div>
+                    <div class="px-4 pb-6">
+                        <h4 class="text-xl font-bold mb-1">Yogurt e Chia</h4>
+                        <span class="text-xs font-semibold text-pink-500 bg-pink-50 px-2 py-1 rounded mb-4 inline-block tracking-tighter">CALCIO + OMEGA-3</span>
+                        <p class="text-gray-600 text-sm">Stabilizza l'umore grazie ai probiotici e agli acidi grassi buoni.</p>
+                    </div>
+                </div>
+                <!-- Flavor 4 -->
+                <div class="flavor-card bg-white p-2 rounded-3xl shadow-lg border border-gray-100">
+                    <div class="h-48 rounded-2xl bg-orange-100 mb-6 flex items-center justify-center">
+                        <span class="text-6xl">🍍</span>
+                    </div>
+                    <div class="px-4 pb-6">
+                        <h4 class="text-xl font-bold mb-1">Ananas e Zenzero</h4>
+                        <span class="text-xs font-semibold text-orange-500 bg-orange-50 px-2 py-1 rounded mb-4 inline-block tracking-tighter">ANTI-INFIAMMATORIO</span>
+                        <p class="text-gray-600 text-sm">La bromelina dell'ananas per sgonfiare l'addome in modo naturale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Kit Section -->
+    <section id="kit" class="py-20 bg-amber-900 text-white px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl md:text-5xl mb-6">L'Emergency Box</h2>
+                <p class="text-lg text-amber-200 mb-8 leading-relaxed">
+                    A volte uscire è l'ultima cosa che vuoi fare. Il nostro box a domicilio include:<br>
+                    • 500g di Gelato Funzionale<br>
+                    • Una tisana rilassante al lampone<br>
+                    • Una borsa dell'acqua calda in prestito<br>
+                    • Un messaggio di incoraggiamento
+                </p>
+                <button class="bg-amber-400 text-amber-950 px-8 py-4 rounded-full text-lg font-bold hover:bg-amber-300 transition shadow-lg">Ordina il Box Salva-Vita</button>
+            </div>
+            <div class="md:w-1/2 bg-amber-800 p-8 rounded-[40px] shadow-inner flex items-center justify-center">
+                <div class="text-center">
+                    <div class="text-8xl mb-4">📦</div>
+                    <div class="text-2xl font-bold italic tracking-wider">LUNA PIENA @ HOME</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA / Location -->
+    <section id="contatti" class="py-20 px-6">
+        <div class="max-w-3xl mx-auto bg-amber-100 p-12 rounded-[50px] text-center border-2 border-amber-200">
+            <h2 class="text-3xl font-bold mb-6 italic">Vieni a trovarci nel tuo momento No.</h2>
+            <p class="text-gray-700 mb-8">Siamo a Milano, Roma e Firenze. Cerca l'insegna luminosa a forma di luna calante.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+                    📍 Via della Serotonina, 12 - Milano
+                </div>
+                <div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full text-sm font-semibold shadow-sm">
+                    📞 800-RELAX-NOW
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-200 text-center">
+        <div class="text-xl font-bold mb-4 opacity-50">LUNA PIENA</div>
+        <p class="text-xs text-gray-400 uppercase tracking-widest">&copy; 2024 Luna Piena Gelateria. Tutti i diritti riservati. <br> Creato per il tuo benessere ciclico.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
